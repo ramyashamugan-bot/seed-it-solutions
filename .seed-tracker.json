@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
       "lastSolvedAt": "2026-12-30T13:26:23.658Z"
+    },
+    "Q507": {
+      "questionId": "Q507",
+      "title": "Perfect Number Problem",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q507-perfect-number-problem",
+      "lastSolvedAt": "2027-01-01T15:16:57.559Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T13:26:23.658Z"
+  "lastSynced": "2027-01-01T15:16:57.559Z"
 }
